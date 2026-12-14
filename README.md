@@ -89,4 +89,4 @@ The purpose of this project was to develop practical database management skills 
 
 ## Author
 
-**Lufuno Nanjelele**
+**Lufuno Nenjelele**
